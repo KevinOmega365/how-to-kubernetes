@@ -39,4 +39,3 @@ kubectl create -f ./kube
 ``` terminal
 mirrord exec -f mirrord.json -- dotnet run --project src
 ```
-
